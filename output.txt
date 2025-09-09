@@ -1,0 +1,4 @@
+✅ Log file found
+🚨 Found 2 errors in app.log
+📂 Backup created: backup_app_20250910_012946.log
+❌ No internet connection
